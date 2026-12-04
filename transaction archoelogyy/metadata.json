@@ -1,0 +1,6 @@
+{
+  "name": "OSS Intelligence – Transaction Archaeology",
+  "description": "Open-Source Economic Intelligence Platform connecting blockchain transactions, financial flows, developers, GitHub repositories, software dependencies, and maintenance risks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
